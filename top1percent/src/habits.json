@@ -1,0 +1,23 @@
+[
+  {
+    "id": "habit001",
+    "title": "Plan Tomorrow, Tonight",
+    "description": "Top 1% performers plan their next day before sleeping.",
+    "motivation": "The key to success is not motivation, it’s preparation.",
+    "premium": false
+  },
+  {
+    "id": "habit002",
+    "title": "Read 20 Pages",
+    "description": "Top investors read daily to stay ahead.",
+    "motivation": "Knowledge compounds like money.",
+    "premium": true
+  },
+  {
+    "id": "habit003",
+    "title": "Exercise 30 Minutes",
+    "description": "Top 1% prioritize health for peak performance.",
+    "motivation": "Your body fuels your success.",
+    "premium": false
+  }
+]
